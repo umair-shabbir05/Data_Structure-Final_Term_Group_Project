@@ -1,0 +1,88 @@
+===== Customers (from head) =====
+
+Customer 1
+Name         : Usman
+Email        : k213225@nu.edu.pk
+Address      : -
+Total spent  : Rs. 999
+
+Customer 2
+Name         : Fatima
+Email        : k213455@nu.edu.pk
+Address      : DE
+Total spent  : Rs. 700
+
+Customer 3
+Name         : Test-ID-A
+Email        : TestA@.edu.pk
+Address      : -
+Total spent  : Rs. 1200
+
+Customer 4
+Name         : Test-ID-B
+Email        : TestB@.edu.pk
+Address      : -
+Total spent  : Rs. 400
+
+Customer 5
+Name         : Test-ID-C
+Email        : TestC@nu.edu.pk
+Address      : -
+Total spent  : Rs. 9999
+
+Customer 6
+Name         : Test-ID-D
+Email        : TestD@nu.edu.pk
+Address      : -
+Total spent  : Rs. 100
+
+Customer 7
+Name         : Umair
+Email        : Umair.Sadozai@gmail.com
+Address      : Islamabad, Pakistan
+Total spent  : Rs. 420
+
+===== Customers sorted by money spent (ascending) =====
+
+Customer 1
+Name         : Test-ID-D
+Email        : TestD@nu.edu.pk
+Address      : -
+Total spent  : Rs. 100
+
+Customer 2
+Name         : Test-ID-B
+Email        : TestB@.edu.pk
+Address      : -
+Total spent  : Rs. 400
+
+Customer 3
+Name         : Umair
+Email        : Umair.Sadozai@gmail.com
+Address      : Islamabad, Pakistan
+Total spent  : Rs. 420
+
+Customer 4
+Name         : Fatima
+Email        : k213455@nu.edu.pk
+Address      : DE
+Total spent  : Rs. 700
+
+Customer 5
+Name         : Usman
+Email        : k213225@nu.edu.pk
+Address      : -
+Total spent  : Rs. 999
+
+Customer 6
+Name         : Test-ID-A
+Email        : TestA@.edu.pk
+Address      : -
+Total spent  : Rs. 1200
+
+Customer 7
+Name         : Test-ID-C
+Email        : TestC@nu.edu.pk
+Address      : -
+Total spent  : Rs. 9999
+
