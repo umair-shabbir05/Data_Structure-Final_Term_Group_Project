@@ -1,6 +1,6 @@
 ===== Food items and earnings =====
 
-* Biryani  |  Price: Rs. 150  |  Earned: Rs. 300
+* Biryani  |  Price: Rs. 150  |  Earned: Rs. 450
 * Burger  |  Price: Rs. 200  |  Earned: Rs. 0
 * Cheese-Burger  |  Price: Rs. 250  |  Earned: Rs. 0
 * Chicken-Karahi  |  Price: Rs. 890  |  Earned: Rs. 0
@@ -8,7 +8,7 @@
 * Chocolate-Cake  |  Price: Rs. 500  |  Earned: Rs. 0
 * Chow-mein  |  Price: Rs. 500  |  Earned: Rs. 0
 * Drink-Large  |  Price: Rs. 200  |  Earned: Rs. 0
-* Drink-Small  |  Price: Rs. 60  |  Earned: Rs. 120
+* Drink-Small  |  Price: Rs. 60  |  Earned: Rs. 0
 * Dumplings  |  Price: Rs. 750  |  Earned: Rs. 0
 * Fried-Rice  |  Price: Rs. 650  |  Earned: Rs. 0
 * Haleem  |  Price: Rs. 250  |  Earned: Rs. 0
@@ -16,8 +16,7 @@
 * Manchurian  |  Price: Rs. 700  |  Earned: Rs. 0
 * Nihari  |  Price: Rs. 600  |  Earned: Rs. 0
 * Noodle-Soup  |  Price: Rs. 290  |  Earned: Rs. 0
-* NoonChai  |  Price: Rs. 300  |  Earned: Rs. 0
 * Spaghetti  |  Price: Rs. 895  |  Earned: Rs. 0
 * Wonton  |  Price: Rs. 675  |  Earned: Rs. 0
 
-Company total earnings: Rs. 420
+Company total earnings: Rs. 450

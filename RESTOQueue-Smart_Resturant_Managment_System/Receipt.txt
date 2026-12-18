@@ -1,11 +1,10 @@
 
 =============== RECEIPT #1 ===============
-Customer : Umair
-Address  : Islamabad, Pakistan
+Customer : Zain
+Address  : Islamabad
 ----------------------------------------
-Biryani x2   Rs. 300
-Drink-Small x2   Rs. 120
+Biryani x3   Rs. 450
 ----------------------------------------
-Total Bill: Rs. 420
-Your food will arrive in 30 minutes with our driver Usman.
+Total Bill: Rs. 450
+Your food will arrive in 30 minutes with our driver Asuka.
 ============= Have a good meal! ==============

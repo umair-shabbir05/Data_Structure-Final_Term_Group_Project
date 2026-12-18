@@ -1,21 +1,21 @@
 ===== Customers (from head) =====
 
 Customer 1
-Name         : Usman
-Email        : k213225@nu.edu.pk
-Address      : -
-Total spent  : Rs. 999
+Name         : Zain
+Email        : 2502035@students.au.edu.pk
+Address      : Faislabad
+Total spent  : Rs. 1449
 
 Customer 2
-Name         : Fatima
-Email        : k213455@nu.edu.pk
-Address      : DE
+Name         : SayyedAbuBakkar
+Email        : hussainabubakkar407@gmail.com
+Address      : Swabi
 Total spent  : Rs. 700
 
 Customer 3
-Name         : Test-ID-A
-Email        : TestA@.edu.pk
-Address      : -
+Name         : Musa
+Email        : musakhan45473@gmail.com
+Address      : Swat
 Total spent  : Rs. 1200
 
 Customer 4
@@ -36,12 +36,6 @@ Email        : TestD@nu.edu.pk
 Address      : -
 Total spent  : Rs. 100
 
-Customer 7
-Name         : Umair
-Email        : Umair.Sadozai@gmail.com
-Address      : Islamabad, Pakistan
-Total spent  : Rs. 420
-
 ===== Customers sorted by money spent (ascending) =====
 
 Customer 1
@@ -57,30 +51,24 @@ Address      : -
 Total spent  : Rs. 400
 
 Customer 3
-Name         : Umair
-Email        : Umair.Sadozai@gmail.com
-Address      : Islamabad, Pakistan
-Total spent  : Rs. 420
-
-Customer 4
-Name         : Fatima
-Email        : k213455@nu.edu.pk
-Address      : DE
+Name         : SayyedAbuBakkar
+Email        : hussainabubakkar407@gmail.com
+Address      : Swabi
 Total spent  : Rs. 700
 
-Customer 5
-Name         : Usman
-Email        : k213225@nu.edu.pk
-Address      : -
-Total spent  : Rs. 999
-
-Customer 6
-Name         : Test-ID-A
-Email        : TestA@.edu.pk
-Address      : -
+Customer 4
+Name         : Musa
+Email        : musakhan45473@gmail.com
+Address      : Swat
 Total spent  : Rs. 1200
 
-Customer 7
+Customer 5
+Name         : Zain
+Email        : 2502035@students.au.edu.pk
+Address      : Faislabad
+Total spent  : Rs. 1449
+
+Customer 6
 Name         : Test-ID-C
 Email        : TestC@nu.edu.pk
 Address      : -

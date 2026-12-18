@@ -625,9 +625,9 @@ private:
     // Put some starting customers and food items so the program can be tested at once
     void loadDefaultData() {
         // Customers: username, password, email, address, total spent
-        customers.pushBack("Usman", "Usman932", "k213225@nu.edu.pk", "-", 999);
-        customers.pushBack("Fatima", "Fati12389", "k213455@nu.edu.pk", "DE", 700);
-        customers.pushBack("Test-ID-A", "Test12", "TestA@.edu.pk", "-", 1200);
+        customers.pushBack("Zain", "Zain25", "2502035@students.au.edu.pk", "Islamabad", 999);
+        customers.pushBack("SayyedAbuBakkar", "Abubakkar9", "hussainabubakkar407@gmail.com", "Swabi", 700);
+        customers.pushBack("Musa", "Musa12", "musakhan45473@gmail.com", "Swat", 1200);
         customers.pushBack("Test-ID-B", "Test34", "TestB@.edu.pk", "-", 400);
         customers.pushBack("Test-ID-C", "Test56", "TestC@nu.edu.pk", "-", 9999);
         customers.pushBack("Test-ID-D", "Test78", "TestD@nu.edu.pk", "-", 100);
